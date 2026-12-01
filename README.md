@@ -29,3 +29,5 @@ Get `borya_beta_by_snixxyy.zip` from the [Releases](../../releases) page.
 
 - Twitch: [twitch.tv/snixxyy_](https://twitch.tv/snixxyy_)
 - Telegram: [t.me/snixxyy_twitch](https://t.me/snixxyy_twitch)
+
+## Telegram channel for the English version: https://t.me/friend_borya
