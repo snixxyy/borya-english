@@ -19,9 +19,10 @@ Get `borya_beta_by_snixxyy.zip` from the [Releases](../../releases) page.
 
 ## How to install
 
-1. Press Win+R, paste `%appdata%\.minecraft` and press Enter.
-2. Open the `mods` folder (create it if it isn't there).
-3. Put both files from the archive's `mods` folder into it: the mod and Fabric API.
+1. Download and extract the .zip archive.
+2. Press Win+R, paste `%appdata%\.minecraft` and press Enter.
+3. Open the `mods` folder (create it if it isn't there).
+4. Put both files from the archive's `mods` folder into it: the mod and Fabric API.
 
 ❗ Please read the instructions (the PDF in the archive) before playing!
 
