@@ -27,5 +27,5 @@ Get `borya_beta_by_snixxyy.zip` from the [Releases](../../releases) page.
 
 ## My Russian-language channels
 
-- Twitch: https://twitch.tv/snixxyy_
+- Twitch: (https://twitch.tv/snixxyy_)
 - Telegram: https://t.me/snixxyy_twitch
