@@ -25,8 +25,6 @@ Get `borya_beta_by_snixxyy.zip` from the [Releases](../../releases) page.
 
 ❗ Please read the instructions (the PDF in the archive) before playing!
 
-Found a mistake in the translation? Message me on Telegram: https://t.me/snixxyy_twitch
-
 ## My Russian-language channels
 
 - Twitch: https://twitch.tv/snixxyy_
