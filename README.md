@@ -7,7 +7,7 @@ Borya is a friend and helper for Minecraft: he lives next to you, learns, fights
 ⚠️ This is a beta, made for single-player. There are still bugs.
 
 I did not make this mod, I only translated it into English.
-Original author: DoNila — https://t.me/friend_borya
+Original author: DoNila — https://t.me/mcfriend_borya
 
 ## Game version
 
