@@ -8,7 +8,6 @@ This is the **completed version** — all branches are unlocked, and you can eve
 
 I did not make this mod, I only translated it into English.
 - Original author: DoNila — https://t.me/mcfriend_borya
-- Mod rework: silentaloud
 
 ## Game version
 
