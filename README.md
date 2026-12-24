@@ -4,27 +4,29 @@ English translation of the Borya (McFriend) Minecraft mod.
 
 Borya is a friend and helper for Minecraft: he lives next to you, learns, fights, mines and has his own character.
 
-⚠️ This is a beta, made for single-player. There are still bugs.
+This is the **completed version** — all branches are unlocked, and you can even pick his coat pattern, name, and more.
 
 I did not make this mod, I only translated it into English.
-Original author: DoNila — https://t.me/mcfriend_borya
+- Original author: DoNila — https://t.me/mcfriend_borya
+- Mod rework: silentaloud
 
 ## Game version
 
-Minecraft 1.21.1, Fabric
+Minecraft 26.3, Fabric, Java (PC)
 
 ## Download
 
-Get `borya_beta_by_snixxyy.zip` from the [Releases](../../releases) page.
+Get `Borya-1.0.0-26.3-english.jar` and `fabric-api-0.161.0+26.3.jar` from the [Releases](../../releases) page.
+
+*(Looking for the old 1.21.1 beta? It's still available on the [Releases](../../releases) page.)*
 
 ## How to install
 
-1. Download and extract the .zip archive.
-2. Press Win+R, paste `%appdata%\.minecraft` and press Enter.
-3. Open the `mods` folder (create it if it isn't there).
-4. Put both files from the archive's `mods` folder into it: the mod and Fabric API.
+1. Press Win+R, paste `%appdata%\.minecraft` and press Enter.
+2. Open the `mods` folder (create it if it isn't there).
+3. Put both `.jar` files into it: the mod and Fabric API.
 
-❗ Please read the instructions (the PDF in the archive) before playing!
+❗ **Important:** Don't forget to remove the old Borya mod and the old Fabric API from the `mods` folder first!
 
 ## My Russian-language channels
 
